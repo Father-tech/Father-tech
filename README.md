@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou o Eduardo 👋
 
-<!--
-**Father-tech/Father-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas na UNINTER
 
-Here are some ideas to get you started:
+🔧 Comecei minha trajetória em suporte técnico e infraestrutura (Simpress, Grupo Pasquali), e hoje estou migrando para o desenvolvimento de software
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tecnologias que uso e estudo:
+- PHP
+- JavaScript
+- HTML & CSS
+- SQL
+
+🚀 Projetos em destaque:
+- **Cadastro-de-Clientes** — Sistema CRUD em PHP com banco de dados
+- **Todo_list** — Lista de tarefas com CRUD completo em PHP
+
+📫 Como me encontrar:
+- LinkedIn: www.linkedin.com/in/eduardo-sanqueta-642a99238
+
+🌱 Atualmente estudando mais sobre desenvolvimento back-end e boas práticas de programação
